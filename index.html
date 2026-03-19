@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GG – Genius Generations</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a href="#home" class="skip-link">تخطى إلى المحتوى الرئيسي</a>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <div class="logo">
+      <picture>
+        <source srcset="images/logo/logo.webp" type="image/webp">
+        <img src="images/logo/logo.png" alt="GG Genius Generations" width="108" height="108" fetchpriority="high">
+      </picture>
+    </div>
+
+  <!-- Desktop menu -->
+  <ul class="nmenu" id="desktopMenu">
+    <!-- Country flag badge — read only, set by IP -->
+    <li>
+      <div id="countryBadge" style="display:flex;align-items:center;gap:.4rem;background:#F8F9FA;border:1.5px solid #EDEFF2;border-radius:50px;padding:.28rem .85rem;font-size:.82rem;font-weight:700;color:#555;pointer-events:none;user-select:none">
+        <span id="navFlagSVG" style="display:inline-flex;align-items:center;border-radius:3px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.15)">
+          <svg id="navFlagEGP" viewBox="0 0 30 20" width="26" height="17" xmlns="http://www.w3.org/2000/svg">
+            <rect width="30" height="7" fill="#CE1126"/>
+            <rect y="7" width="30" height="6" fill="#fff"/>
+            <rect y="13" width="30" height="7" fill="#000"/>
+          </svg>
+          <svg id="navFlagSAR" viewBox="0 0 30 20" width="26" height="17" xmlns="http://www.w3.org/2000/svg" style="display:none">
+            <rect width="30" height="20" fill="#006C35"/>
+            <line x1="4" y1="14" x2="26" y2="14" stroke="#fff" stroke-width="1.5"/>
+          </svg>
+        </span>
+        <span id="navCountryLabel">مصر</span>
+      </div>
+    </li>
+    <li><a href="#about">من نحن</a></li>
+    <li><a href="#courses">الخدمات</a></li>
+    <li><a href="#faq">الأسئلة الشائعة</a></li>
+    <li><a href="#team">الفريق</a></li>
+    <li><a href="https://wa.me/201066414702" class="ncta"><span class="ncta-txt">تواصل معنا</span><span class="ncta-ico">💬</span></a></li>
+  </ul>
+
+  <!-- Hamburger button — mobile only -->
+  <button class="hamburger" id="hamburgerBtn" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobileMenu">
+    <span class="hb-bar"></span>
+    <span class="hb-bar"></span>
+    <span class="hb-bar"></span>
+  </button>
+</nav>
+
+<!-- Mobile menu overlay -->
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+  <div class="mm-inner">
+
+    <!-- Country badge inside mobile menu -->
+    <div class="mm-country">
+      <div id="mmCountryBadge" style="display:inline-flex;align-items:center;gap:.4rem;background:#F8F9FA;border:1.5px solid #EDEFF2;border-radius:50px;padding:.28rem .85rem;font-size:.82rem;font-weight:700;color:#555">
+        <span style="display:inline-flex;align-items:center;border-radius:3px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.15)">
+          <svg id="mmFlagEGP" viewBox="0 0 30 20" width="22" height="15" xmlns="http://www.w3.org/2000/svg">
+            <rect width="30" height="7" fill="#CE1126"/>
+            <rect y="7" width="30" height="6" fill="#fff"/>
+            <rect y="13" width="30" height="7" fill="#000"/>
+          </svg>
+          <svg id="mmFlagSAR" viewBox="0 0 30 20" width="22" height="15" xmlns="http://www.w3.org/2000/svg" style="display:none">
+            <rect width="30" height="20" fill="#006C35"/>
+            <line x1="4" y1="14" x2="26" y2="14" stroke="#fff" stroke-width="1.5"/>
+          </svg>
+        </span>
+        <span id="mmCountryLabel">مصر</span>
+      </div>
+    </div>
+
+    <!-- Nav links -->
+    <ul class="mm-links">
+      <li><a href="#home"   class="mm-link" data-icon="🏠">الرئيسية</a></li>
+      <li><a href="#about"  class="mm-link" data-icon="🎯">من نحن</a></li>
+      <li><a href="#courses"class="mm-link" data-icon="📚">الخدمات</a></li>
+      <li><a href="#team"   class="mm-link" data-icon="👨‍🏫">الفريق</a></li>
+      <li><a href="#faq"    class="mm-link" data-icon="💬">الأسئلة الشائعة</a></li>
+    </ul>
+
+    <!-- CTA -->
+    <a href="https://wa.me/201066414702?text=مرحبا! أريد الاستفسار عن خدمات GG" class="mm-cta">
+      <span class="wa-dot"></span>
+      <span>تواصل معنا على واتساب</span>
+      <span>←</span>
+    </a>
+
+    <!-- Footer note -->
+    <p class="mm-note">GG – Genius Generations • القاهرة، مصر</p>
+  </div>
+</div>
+
+<!-- Mobile menu backdrop -->
+<div class="mm-backdrop" id="mmBackdrop" onclick="closeMobileMenu()"></div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="blob b3"></div>
+  <div class="hero-inner">
+
+    <div class="hi">
+      <div class="badge">🚀 الجيل العبقري يبدأ هنا</div>
+      <h1>GG – <span class="gr">Genius</span><br>Generations</h1>
+      <p class="hsub">منصتك التعليمية للفهم الحقيقي والتفوق بسهولة</p>
+      <p>مع GG، ستجد محتوى منظم وبسيط، تدريبات متنوعة، وفيديوهات ممتعة تساعدك على الفهم بسرعة وبدون تعقيد. شرح واضح، أمثلة عملية، وملخصات تساعدك على مراجعة كل شيء قبل أي امتحان.</p>
+
+      <!-- CTAs -->
+      <div class="hbtns">
+        <a href="https://wa.me/201066414702?text=مرحبا! أريد الاستفسار عن خدمات GG" class="bm-primary">
+          <span class="wa-dot"></span>
+          <span>تواصل معنا على واتساب</span>
+          <span style="position:relative;z-index:1">←</span>
+        </a>
+        <a href="#courses" class="bo-secondary">📚 استعرض الخدمات</a>
+      </div>
+
+      <!-- Urgency -->
+      <div class="urgency-strip">
+        <span class="urgency-dot"></span>
+        <span>أماكن محدودة هذا الشهر — سارع بالحجز</span>
+      </div>
+
+      <!-- Mini social proof -->
+      <div class="mini-proof">
+        <div class="mp-avatars">
+          <div class="mp-av mp-av1">👩</div>
+          <div class="mp-av mp-av2">👦</div>
+          <div class="mp-av mp-av3">👧</div>
+          <div class="mp-av mp-av4">👨</div>
+        </div>
+        <div class="mp-text">
+          <strong>+٥٠٠ طالب وطالبة</strong>
+          انضموا من مصر والسعودية ⭐ ٥/٥
+        </div>
+      </div>
+
+    </div>
+
+    <!-- HERO VIDEO SLIDER -->
+    <div class="hero-slider-wrap">
+
+      <!-- Viewport -->
+      <div class="hvs-viewport" id="hvsViewport">
+        <div class="hvs-track" id="hvsTrack">
+
+          <!-- Card 0 – Arabic (ابتهال) -->
+          <div class="hvs-card" data-vid-idx="0">
+            <div class="hvs-thumb" style="background:linear-gradient(160deg,#2d1b69,#1a0a3d)">
+              <picture>
+                <source srcset="images/team/ebtihal.webp" type="image/webp">
+                <img src="images/team/ebtihal.jpg" alt="أ. ابتهال أسامة" loading="lazy" decoding="async" style="opacity:.55">
+              </picture>
+              <button class="hvs-play hvs-play-y" aria-label="تشغيل الفيديو" onclick="hvsOpenVideo(0)">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="#fff"><path d="M8 5v14l11-7z"/></svg>
+              </button>
+            </div>
+            <div class="hvs-info">
+              <span class="hvs-subj">📖 اللغة العربية</span>
+              <span class="hvs-teacher">أ. ابتهال أسامة</span>
+            </div>
+          </div>
+
+        </div><!-- /track -->
+      </div><!-- /viewport -->
+
+      <!-- Dot nav -->
+      <div class="hvs-dots" id="hvsDots">
+        <button class="hvs-dot hvs-dot-active" onclick="hvsGoTo(0)"></button>
+      </div>
+
+      <!-- Arrows hidden — single video -->
+
+      <!-- Badge -->
+      <div class="hvs-badge">▶ نماذج شرح حقيقية</div>
+
+    </div><!-- /hero-slider-wrap -->
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="abgrid">
+    <div>
+      <div class="shead">
+        <div class="stag">🎯 من نحن</div>
+        <h2 class="sh2">رسالتنا: نجاحك<br>هدفنا الأول</h2>
+        <p class="sp">GG – Genius Generations منصة تعليمية متكاملة تؤمن بأن كل طالب قادر على التفوق. نقدم دروساً خصوصية، كورسات لغات، وتأسيساً للأطفال من KG لتالتة إعدادي.</p>
+      </div>
+      <div class="feats">
+        <div class="feat rv feat-video" onclick="document.getElementById('hvsViewport').scrollIntoView({behavior:'smooth',block:'center'})" title="شاهد نماذج الشرح" style="cursor:pointer">
+          <div class="fic f1">📹</div>
+          <div style="flex:1">
+            <h4>فيديوهات تفاعلية <span style="display:inline-flex;align-items:center;gap:.25rem;background:linear-gradient(135deg,#FF6B6B,#FF8E8E);color:#fff;font-size:.7rem;font-weight:700;padding:.15rem .55rem;border-radius:50px;margin-right:.4rem;vertical-align:middle">▲ شاهد النماذج</span></h4>
+            <p>شرح بصري ممتع يجعل الحفظ أسهل والفهم أعمق</p>
+          </div>
+        </div>
+        <div class="feat rv"><div class="fic f2">📝</div><div><h4>تدريبات وامتحانات</h4><p>بنك أسئلة ضخم مع تصحيح فوري وتحليل لمستوى الطالب</p></div></div>
+        <div class="feat rv"><div class="fic f3">⚡</div><div><h4>ملخصات سريعة</h4><p>كل مادة في ملخص ذكي يساعدك على المراجعة قبل الامتحان</p></div></div>
+        <div class="feat rv"><div class="fic f4">🤝</div><div><h4>دعم مستمر 24/7</h4><p>فريقنا جاهز للإجابة على أسئلتك في أي وقت عبر واتساب</p></div></div>
+      </div>
+    </div>
+    <div class="about-img rv">
+      <svg viewBox="0 0 420 400" xmlns="http://www.w3.org/2000/svg" width="100%">
+
+        <!-- Background blobs -->
+        <circle cx="210" cy="200" r="175" fill="#4ECDC415"/>
+        <circle cx="320" cy="100" r="80" fill="#FF6B6B10"/>
+        <circle cx="90"  cy="310" r="70" fill="#FFE66D18"/>
+
+        <!-- Whiteboard / big card -->
+        <rect x="55" y="30" width="310" height="200" rx="18" fill="#fff" filter="url(#abSh)"/>
+        <rect x="55" y="30" width="310" height="12"  rx="9"  fill="#FF6B6B"/>
+        <!-- Board lines -->
+        <line x1="80"  y1="75"  x2="340" y2="75"  stroke="#F0F0F5" stroke-width="2"/>
+        <line x1="80"  y1="100" x2="340" y2="100" stroke="#F0F0F5" stroke-width="2"/>
+        <line x1="80"  y1="125" x2="340" y2="125" stroke="#F0F0F5" stroke-width="2"/>
+        <line x1="80"  y1="150" x2="340" y2="150" stroke="#F0F0F5" stroke-width="2"/>
+        <line x1="80"  y1="175" x2="340" y2="175" stroke="#F0F0F5" stroke-width="2"/>
+
+        <!-- Subject icons on board -->
+        <!-- Math -->
+        <circle cx="115" cy="87" r="22" fill="#FF6B6B20"/>
+        <text x="115" y="93" text-anchor="middle" font-size="20">📐</text>
+        <text x="115" y="116" text-anchor="middle" font-size="11" fill="#FF6B6B" font-weight="700">رياضيات</text>
+
+        <!-- English -->
+        <circle cx="185" cy="87" r="22" fill="#4ECDC420"/>
+        <text x="185" y="95" text-anchor="middle" font-size="13" fill="#012169" font-weight="800">EN</text>
+        <text x="185" y="116" text-anchor="middle" font-size="11" fill="#2EAF9F" font-weight="700">إنجليزي</text>
+
+        <!-- Science -->
+        <circle cx="255" cy="87" r="22" fill="#FFE66D30"/>
+        <text x="255" y="93" text-anchor="middle" font-size="20">🔬</text>
+        <text x="255" y="116" text-anchor="middle" font-size="11" fill="#B8960C" font-weight="700">علوم</text>
+
+        <!-- Arabic -->
+        <circle cx="325" cy="87" r="22" fill="#A8E6CF30"/>
+        <text x="325" y="93" text-anchor="middle" font-size="20">📖</text>
+        <text x="325" y="116" text-anchor="middle" font-size="11" fill="#1E9E80" font-weight="700">عربي</text>
+
+        <!-- Progress bar row -->
+        <text x="80" y="143" font-size="11" fill="#777">التقدم الأكاديمي</text>
+        <rect x="80" y="148" width="240" height="10" rx="5" fill="#F0F0F5"/>
+        <rect x="80" y="148" width="192" height="10" rx="5" fill="url(#progGrad)"/>
+        <text x="328" y="158" font-size="11" fill="#FF6B6B" font-weight="700">80%</text>
+
+        <!-- Second progress -->
+        <text x="80" y="178" font-size="11" fill="#777">رضا الطلاب</text>
+        <rect x="80" y="183" width="240" height="10" rx="5" fill="#F0F0F5"/>
+        <rect x="80" y="183" width="235" height="10" rx="5" fill="url(#progGrad2)"/>
+        <text x="328" y="193" font-size="11" fill="#4ECDC4" font-weight="700">98%</text>
+
+        <!-- 3 student cards bottom -->
+        <g transform="translate(55,250)">
+          <rect width="90" height="110" rx="14" fill="#fff" filter="url(#abSh)"/>
+          <circle cx="45" cy="35" r="20" fill="#FF6B6B30"/>
+          <text x="45" y="42" text-anchor="middle" font-size="22">👧</text>
+          <text x="45" y="72" text-anchor="middle" font-size="12" fill="#2D3436" font-weight="700">سارة</text>
+          <text x="45" y="88" text-anchor="middle" font-size="10" fill="#4ECDC4" font-weight="700">A+</text>
+          <!-- Stars -->
+          <text x="22" y="105" font-size="10" fill="#FFE66D">★★★★★</text>
+        </g>
+
+        <g transform="translate(165,240)">
+          <rect width="90" height="110" rx="14" fill="#fff" filter="url(#abSh)"/>
+          <circle cx="45" cy="35" r="20" fill="#4ECDC430"/>
+          <text x="45" y="42" text-anchor="middle" font-size="22">👦</text>
+          <text x="45" y="72" text-anchor="middle" font-size="12" fill="#2D3436" font-weight="700">أحمد</text>
+          <text x="45" y="88" text-anchor="middle" font-size="10" fill="#FF6B6B" font-weight="700">A+</text>
+          <text x="22" y="105" font-size="10" fill="#FFE66D">★★★★★</text>
+        </g>
+
+        <g transform="translate(275,250)">
+          <rect width="90" height="110" rx="14" fill="#fff" filter="url(#abSh)"/>
+          <circle cx="45" cy="35" r="20" fill="#FFE66D40"/>
+          <text x="45" y="42" text-anchor="middle" font-size="22">🧒</text>
+          <text x="45" y="72" text-anchor="middle" font-size="12" fill="#2D3436" font-weight="700">مريم</text>
+          <text x="45" y="88" text-anchor="middle" font-size="10" fill="#B8960C" font-weight="700">A+</text>
+          <text x="22" y="105" font-size="10" fill="#FFE66D">★★★★★</text>
+        </g>
+
+        <!-- Floating badge -->
+        <g transform="translate(290,20)">
+          <rect x="0" y="0" width="95" height="36" rx="18" fill="#FF6B6B" filter="url(#abSh)"/>
+          <text x="47" y="23" text-anchor="middle" font-size="13" fill="#fff" font-weight="700">+500 طالب ⭐</text>
+        </g>
+
+        <defs>
+          <filter id="abSh" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#00000012"/>
+          </filter>
+          <linearGradient id="progGrad" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#FF6B6B"/>
+            <stop offset="100%" stop-color="#FF8E8E"/>
+          </linearGradient>
+          <linearGradient id="progGrad2" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#4ECDC4"/>
+            <stop offset="100%" stop-color="#6FD8D0"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO POPUP -->
+<div id="videoPopup" onclick="closeVideoPopup(event)">
+
+  <div class="vp-backdrop"></div>
+
+  <div class="vp-container" onclick="event.stopPropagation()">
+
+    <!-- Header row -->
+    <div class="vp-header">
+      <div class="vp-counter" id="vidCounter">درس 1 من 1</div>
+      <div class="vp-pills" id="vidPills">
+        <button onclick="vidGoTo(0)" class="vpill" style="width:28px;height:6px;border-radius:3px;border:none;cursor:pointer;background:linear-gradient(90deg,#FFE66D,#F0B429);padding:0;transition:all .3s"></button>
+      </div>
+      <button id="vidCloseBtn" class="vp-close" onclick="closeVideoPopup({target:document.getElementById('videoPopup')})">✕</button>
+    </div>
+
+    <!-- Slider stage -->
+    <div id="vid3dStage" class="vp-stage">
+      <div id="vid3dTrack" class="vp-track">
+
+        <!-- Card 0 — Arabic (ابتهال) -->
+        <div class="vid3card" data-idx="0">
+          <div class="vid-overlay vov-arab" data-idx="0" onclick="vidActivate(0)">
+            <div class="vp-play-btn vpb-arab">
+              <svg class="vp-play-svg" viewBox="0 0 24 24" width="26" height="26" fill="#fff"><path d="M8 5v14l11-7z"/></svg>
+            </div>
+            <div class="vp-vid-title">📖 نموذج درس — اللغة العربية</div>
+            <div class="vp-vid-teacher">أ. ابتهال أسامة • اللغة العربية</div>
+          </div>
+          <div class="vp-iframe-wrap">
+            <iframe class="vid3iframe" data-idx="0" src="" frameborder="0"
+              allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+          </div>
+        </div>
+
+      </div><!-- /track -->
+
+      <!-- Popup arrows hidden — single video -->
+
+    </div><!-- /stage -->
+
+    <!-- Info bar -->
+    <div class="vp-infobar">
+      <div>
+        <div id="vidTitle" class="vp-title">📖 نموذج درس — اللغة العربية</div>
+        <div id="vidTeacher" class="vp-teacher">أ. ابتهال أسامة • اللغة العربية</div>
+      </div>
+      <div class="vp-dots" id="vidDots"></div>
+    </div>
+
+  </div>
+</div>
+
+<!-- COURSES -->
+
+<section id="courses">
+  <div class="shead" style="text-align:center">
+    <div class="stag">📚 خدماتنا التعليمية</div>
+    <h2 class="sh2">كل اللي محتاجه في مكان واحد</h2>
+    <p class="sp" style="margin:0 auto">دروس خصوصية، كورسات لغات، وتأسيس للأطفال — من KG لتالتة إعدادي</p>
+  </div>
+
+  <div class="tabs">
+    <button class="tab on" data-tab="private">📖 دروس خصوصية</button>
+    <button class="tab" data-tab="langs">🌍 كورسات اللغات</button>
+    <button class="tab" data-tab="kids">🧸 تأسيس الأطفال</button>
+  </div>
+
+  <div class="pane on" id="tab-private">
+    <div class="cgrid">
+      <div class="card rv">
+        <div class="cthumb t1"><div class="dc" style="background:#FF6B6B;top:-25px;left:-25px"></div>📖</div>
+        <div class="cbody"><span class="clvl lv1">KG → تالتة إعدادي</span><div class="price-tag" data-egp="250" data-sar="50"><span class="ico">💰</span><span class="pflag"></span><span class="amt">150</span><span class="cur">ج.م / حصة</span></div><h3 class="ctit">اللغة العربية</h3><p class="cdesc">قراءة، كتابة، قواعد، وإملاء بأسلوب ممتع وتدريبات مكثفة تناسب كل المراحل</p><div class="cmeta"><span>👤 فردي أو مجموعات</span><span>📍 أونلاين أو حضور</span></div><div class="cfoot"><span class="clbl">تواصل للاستفسار</span><a href="https://wa.me/201066414702?text=أريد حجز درس خصوصي في اللغة العربية" class="cbook">احجز الآن</a></div></div>
+      </div>
+      <div class="card rv">
+        <div class="cthumb t2" style="flex-direction:column;gap:6px"><div class="dc" style="background:#4ECDC4;bottom:-25px;right:-25px"></div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 36" width="60" height="36" style="border-radius:4px;box-shadow:0 1px 4px rgba(0,0,0,.2)">
+  <rect width="60" height="36" fill="#012169"/>
+  <path d="M0,0 L60,36 M60,0 L0,36" stroke="#fff" stroke-width="7"/>
+  <path d="M0,0 L60,36 M60,0 L0,36" stroke="#C8102E" stroke-width="4"/>
+  <path d="M30,0 V36 M0,18 H60" stroke="#fff" stroke-width="12"/>
+  <path d="M30,0 V36 M0,18 H60" stroke="#C8102E" stroke-width="7"/>
+</svg></div>
+        <div class="cbody"><span class="clvl lv2">KG → تالتة إعدادي</span><div class="price-tag" data-egp="250" data-sar="50"><span class="ico">💰</span><span class="pflag"></span><span class="amt">150</span><span class="cur">ج.م / حصة</span></div><h3 class="ctit">اللغة الإنجليزية</h3><p class="cdesc">Grammar, Reading, Writing &amp; Speaking مع Phonics للصغار وفق مناهج كامبردج وأكسفورد</p><div class="cmeta"><span>👤 فردي أو مجموعات</span><span>📍 أونلاين أو حضور</span></div><div class="cfoot"><span class="clbl">تواصل للاستفسار</span><a href="https://wa.me/201066414702?text=أريد حجز درس خصوصي في اللغة الإنجليزية" class="cbook">احجز الآن</a></div></div>
+      </div>
+      <div class="card rv">
+        <div class="cthumb t3"><div class="dc" style="background:#FFE66D;top:-25px;right:-25px"></div>🔢</div>
+        <div class="cbody"><span class="clvl lv3">KG → تالتة إعدادي</span><div class="price-tag" data-egp="250" data-sar="50"><span class="ico">💰</span><span class="pflag"></span><span class="amt">150</span><span class="cur">ج.م / حصة</span></div><h3 class="ctit">الرياضيات – Math</h3><p class="cdesc">أساسيات الأرقام للصغار حتى الجبر والهندسة للإعدادي، بأمثلة عملية وأسلوب مبسط</p><div class="cmeta"><span>👤 فردي أو مجموعات</span><span>📍 أونلاين أو حضور</span></div><div class="cfoot"><span class="clbl">تواصل للاستفسار</span><a href="https://wa.me/201066414702?text=أريد حجز درس خصوصي في الرياضيات" class="cbook">احجز الآن</a></div></div>
+      </div>
+      <div class="card rv">
+        <div class="cthumb t4"><div class="dc" style="background:#A8E6CF;bottom:-25px;left:-25px"></div>🔬</div>
+        <div class="cbody"><span class="clvl lv4">KG → تالتة إعدادي</span><div class="price-tag" data-egp="250" data-sar="50"><span class="ico">💰</span><span class="pflag"></span><span class="amt">150</span><span class="cur">ج.م / حصة</span></div><h3 class="ctit">العلوم – Science</h3><p class="cdesc">متعة تعلم العلوم مع تجارب علمية تفاعلية تجعل العلوم مغامرة وليست حفظاً</p><div class="cmeta"><span>👤 فردي أو مجموعات</span><span>📍 أونلاين أو حضور</span></div><div class="cfoot"><span class="clbl">تواصل للاستفسار</span><a href="https://wa.me/201066414702?text=أريد حجز درس خصوصي في العلوم" class="cbook">احجز الآن</a></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pane" id="tab-langs">
+    <div class="opentag">🔓 كورسات مفتوحة — التسجيل متاح الآن لجميع الأعمار</div>
+    <div class="cgrid">
+      <div class="card rv">
+        <div class="cthumb t2" style="flex-direction:column;gap:6px"><div class="dc" style="background:#4ECDC4;bottom:-25px;right:-25px"></div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 36" width="60" height="36" style="border-radius:4px;box-shadow:0 1px 4px rgba(0,0,0,.2)">
+  <rect width="60" height="36" fill="#012169"/>
+  <path d="M0,0 L60,36 M60,0 L0,36" stroke="#fff" stroke-width="7"/>
+  <path d="M0,0 L60,36 M60,0 L0,36" stroke="#C8102E" stroke-width="4"/>
+  <path d="M30,0 V36 M0,18 H60" stroke="#fff" stroke-width="12"/>
+  <path d="M30,0 V36 M0,18 H60" stroke="#C8102E" stroke-width="7"/>
+</svg></div>
+        <div class="cbody"><span class="clvl lv2">مفتوح للجميع</span><h3 class="ctit">كورس اللغة الإنجليزية</h3><p class="cdesc">من المبتدئ للمتقدم — Grammar, Speaking, Listening &amp; Writing بأسلوب تفاعلي ممتع مع شهادة إتمام</p><div class="cfoot"><span class="clbl">تواصل للاستفسار</span><a href="https://wa.me/201066414702?text=أريد الاشتراك في كورس الإنجليزية" class="cbook">سجّل الآن</a></div></div>
+      </div>
+      <div class="card rv">
+        <div class="cthumb t3" style="flex-direction:column;gap:6px"><div class="dc" style="background:#FFE66D;top:-25px;left:-25px"></div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 36" width="60" height="36" style="border-radius:4px;box-shadow:0 1px 4px rgba(0,0,0,.2)">
+  <rect width="60" height="12" fill="#000"/>
+  <rect y="12" width="60" height="12" fill="#D00"/>
+  <rect y="24" width="60" height="12" fill="#FFCE00"/>
+</svg></div>
+        <div class="cbody"><span class="clvl lv3">مفتوح للجميع</span><h3 class="ctit">كورس اللغة الألمانية</h3><p class="cdesc">تعلم الألمانية من الصفر — الحروف، المفردات، الجمل اليومية حتى محادثة بسيطة بثقة</p><div class="cfoot"><span class="clbl">تواصل للاستفسار</span><a href="https://wa.me/201066414702?text=أريد الاشتراك في كورس الألمانية" class="cbook">سجّل الآن</a></div></div>
+      </div>
+      <div class="card rv">
+        <div class="cthumb t1" style="flex-direction:column;gap:6px"><div class="dc" style="background:#FF6B6B;top:-25px;right:-25px"></div><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 36" width="60" height="36" style="border-radius:4px;box-shadow:0 1px 4px rgba(0,0,0,.2)">
+  <rect width="20" height="36" fill="#002395"/>
+  <rect x="20" width="20" height="36" fill="#fff"/>
+  <rect x="40" width="20" height="36" fill="#ED2939"/>
+</svg></div>
+        <div class="cbody"><span class="clvl lv1">مفتوح للجميع</span><h3 class="ctit">كورس اللغة الفرنسية</h3><p class="cdesc">Bonjour! تعلم الفرنسية بأسلوب عصري — من النطق الصحيح للمحادثة اليومية والقواعد الأساسية</p><div class="cfoot"><span class="clbl">تواصل للاستفسار</span><a href="https://wa.me/201066414702?text=أريد الاشتراك في كورس الفرنسية" class="cbook">سجّل الآن</a></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="pane" id="tab-kids">
+    <div class="kbox">
+      <h3>🧸 برنامج تأسيس الأطفال</h3>
+      <p>برنامج متكامل للأطفال من KG حتى الصف الثالث الابتدائي — تأسيس قوي في القراءة والكتابة والأرقام بأساليب تعليمية مرحة ومبتكرة تناسب كل طفل</p>
+      <div class="ktags">
+        <span>🎈 KG1 &amp; KG2</span>
+        <span>✏️ أولى ابتدائي</span>
+        <span>📚 تانية ابتدائي</span>
+        <span>🌟 تالتة ابتدائي</span>
+      </div>
+    </div>
+    <div class="cgrid2">
+      <div class="card rv">
+        <div class="cthumb t1"><div class="dc" style="background:#FF6B6B;top:-25px;left:-25px"></div>🔤</div>
+        <div class="cbody"><span class="clvl lv1">KG → تالتة ابتدائي</span><div class="price-tag" data-egp="250" data-sar="50"><span class="ico">💰</span><span class="pflag"></span><span class="amt">120</span><span class="cur">ج.م / حصة</span></div><h3 class="ctit">تأسيس القراءة والكتابة</h3><p class="cdesc">تعليم الحروف والكلمات والجمل بطريقة حسية وبصرية ممتعة تبني ثقة الطفل من اليوم الأول</p><div class="cfoot"><span class="clbl">تواصل للاستفسار</span><a href="https://wa.me/201066414702?text=أريد حجز تأسيس القراءة والكتابة" class="cbook">احجز الآن</a></div></div>
+      </div>
+      <div class="card rv">
+        <div class="cthumb t2"><div class="dc" style="background:#4ECDC4;bottom:-25px;right:-25px"></div>🔢</div>
+        <div class="cbody"><span class="clvl lv2">KG → تالتة ابتدائي</span><div class="price-tag" data-egp="250" data-sar="50"><span class="ico">💰</span><span class="pflag"></span><span class="amt">120</span><span class="cur">ج.م / حصة</span></div><h3 class="ctit">تأسيس الأرقام والرياضيات</h3><p class="cdesc">الأرقام والجمع والطرح والضرب بألعاب تعليمية تفاعلية تجعل الطفل يحب الرياضيات من الصغر</p><div class="cfoot"><span class="clbl">تواصل للاستفسار</span><a href="https://wa.me/201066414702?text=أريد حجز تأسيس الأرقام" class="cbook">احجز الآن</a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- TEAM -->
+<section id="team">
+  <div class="shead" style="text-align:center">
+    <div class="stag">👨‍🏫 فريقنا</div>
+    <h2 class="sh2">المدرسون الذين يصنعون الفارق</h2>
+    <p class="sp" style="margin:0 auto">خبراء حقيقيون، مهتمون بكل طالب، وشغوفون بالتعليم</p>
+  </div>
+  <div class="slider-outer">
+    <div class="slider-track" id="strack">
+      <div class="slide"><div class="tcard"><div class="tav av5">
+          <picture>
+            <source srcset="images/team/marwa.webp" type="image/webp">
+            <img src="images/team/marwa.jpg" alt="أ. مروة عبدالعزيز زايد" width="160" height="160" loading="lazy" decoding="async">
+          </picture>
+        </div><h3 class="tname">أ. مروة عبدالعزيز زايد</h3><div class="trole">مدرسة اللغة الإنجليزية</div><p class="tbio">ليسانس آداب وتربية، شهادات من المجلس البريطاني. متخصصة في Phonics وفق مناهج كامبردج وأكسفورد. خبرة 8 سنوات بمدارس اللغات و3 سنوات تدريس أونلاين تفاعلي</p></div></div>
+      <div class="slide"><div class="tcard"><div class="tav av6">
+          <picture>
+            <source srcset="images/team/abdularaman.webp" type="image/webp">
+            <img src="images/team/abdularaman.jpg" alt="أ. عبدالرحمن محمد فوزي" width="160" height="160" loading="lazy" decoding="async">
+          </picture>
+        </div><h3 class="tname">أ. عبدالرحمن محمد فوزي</h3><div class="trole">مدرس Math &amp; Science – خلفية هندسية</div><p class="tbio">خبرة 8+ سنوات في تدريس الرياضيات والعلوم بالإنجليزية لمدارس اللغات. دبلوم تربوي من جامعة عين شمس، متخصص في التعلم النشط وتبسيط المفاهيم العلمية بالمنطق الهندسي التحليلي</p></div></div>
+      <div class="slide"><div class="tcard"><div class="tav av7">
+          <picture>
+            <source srcset="images/team/ebtihal.webp" type="image/webp">
+            <img src="images/team/ebtihal.jpg" alt="أ. ابتهال أسامة" width="160" height="160" loading="lazy" decoding="async">
+          </picture>
+        </div><h3 class="tname">أ. ابتهال أسامة</h3><div class="trole">مدرسة اللغة العربية والدراسات الإسلامية</div><p class="tbio">ليسانس تربية – لغة عربية ودراسات إسلامية. خبرة 9 سنوات في التدريس والإشراف بمدارس اللغات. متخصصة في توظيف الذكاء الاصطناعي في التعليم وتنمية مهارات التفكير الإبداعي</p></div></div>
+      <div class="slide"><div class="tcard"><div class="tav av1">🧪</div><h3 class="tname">أ. إيمان محمود فتوح</h3><div class="trole">مدرسة الكيمياء</div><p class="tbio">بكالوريوس علوم – كيمياء، جامعة عين شمس (2008/2009). خبرة 7 سنوات في التدريس والإشراف التعليمي بمدارس اللغات، متخصصة في تطوير الأداء الأكاديمي وضمان جودة العملية التعليمية.</p></div></div>
+    </div>
+  </div>
+  <div class="sctrl">
+    <button class="sarr" id="sprev">&#8250;</button>
+    <div class="sdots" id="sdots"></div>
+    <button class="sarr" id="snext">&#8249;</button>
+  </div>
+</section>
+
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="shead" style="text-align:center">
+    <div class="stag">💬 أسئلة شائعة</div>
+    <h2 class="sh2">كل أسئلتك في <span class="gr">مكان واحد</span></h2>
+    <p class="sp" style="margin:0 auto">اللي بتسأل عنه الأهل دايماً — إجابات واضحة وبدون تعقيد</p>
+  </div>
+
+  <div class="faq-grid">
+
+    <!-- Q1 -->
+    <div class="faq-item open rv">
+      <button class="faq-btn" onclick="faqToggle(this)">
+        <span class="faq-q">📍 الحصص أونلاين ولا حضور؟</span>
+        <i class="faq-icon">+</i>
+      </button>
+      <div class="faq-body">
+        <p class="faq-ans">متاح الاتنين! الحصص أونلاين عبر Zoom أو Google Meet، وكمان في حصص حضور لأهل القاهرة والجيزة. تقدر تختار اللي يناسبك وتغير في أي وقت.</p>
+      </div>
+    </div>
+
+    <!-- Q2 -->
+    <div class="faq-item rv">
+      <button class="faq-btn" onclick="faqToggle(this)">
+        <span class="faq-q">💰 فيه حصة تجريبية مجانية؟</span>
+        <i class="faq-icon">+</i>
+      </button>
+      <div class="faq-body">
+        <p class="faq-ans">أيوه! أول حصة تجريبية مجانية بالكامل عشان تشوف الأسلوب وتتأكد إن المنهج مناسب لطفلك قبل ما تلتزم بأي حاجة.</p>
+      </div>
+    </div>
+
+    <!-- Q3 -->
+    <div class="faq-item rv">
+      <button class="faq-btn" onclick="faqToggle(this)">
+        <span class="faq-q">🎒 من KG لحد أنهي مرحلة؟</span>
+        <i class="faq-icon">+</i>
+      </button>
+      <div class="faq-body">
+        <p class="faq-ans">بنغطي من KG1 لحد تالتة إعدادي — وكمان كورسات اللغات مفتوحة لكل الأعمار. كل مرحلة ليها مناهج وأسلوب تدريس يناسب عمر الطالب.</p>
+      </div>
+    </div>
+
+    <!-- Q4 -->
+    <div class="faq-item rv">
+      <button class="faq-btn" onclick="faqToggle(this)">
+        <span class="faq-q">🎥 الحصص بتتسجل؟</span>
+        <i class="faq-icon">+</i>
+      </button>
+      <div class="faq-body">
+        <p class="faq-ans">أيوه، الحصص الأونلاين بتتسجل وبترسل للطالب خلال 24 ساعة. يقدر يرجعلها في أي وقت للمراجعة قبل الامتحانات.</p>
+      </div>
+    </div>
+
+    <!-- Q5 -->
+    <div class="faq-item rv">
+      <button class="faq-btn" onclick="faqToggle(this)">
+        <span class="faq-q">📊 إزاي بتتابعوا تقدم ابني؟</span>
+        <i class="faq-icon">+</i>
+      </button>
+      <div class="faq-body">
+        <p class="faq-ans">بعد كل حصة بنبعتلك تقرير قصير عن أداء الطالب ونقاط القوة والضعف. وفيه تواصل مستمر مع ولي الأمر عبر واتساب في أي وقت.</p>
+      </div>
+    </div>
+
+    <!-- Q6 -->
+    <div class="faq-item rv">
+      <button class="faq-btn" onclick="faqToggle(this)">
+        <span class="faq-q">🔄 ممكن أغير موعد الحصة أو أوقف؟</span>
+        <i class="faq-icon">+</i>
+      </button>
+      <div class="faq-body">
+        <p class="faq-ans">طبعاً — المرونة أساسية عندنا. تقدر تعدل المواعيد بإشعار 24 ساعة، وفيه مش شرط الالتزام بعدد معين من الحصص.</p>
+      </div>
+    </div>
+
+    <!-- Q7 -->
+    <div class="faq-item rv">
+      <button class="faq-btn" onclick="faqToggle(this)">
+        <span class="faq-q">🇸🇦 أنا من السعودية — ينفع أشترك؟</span>
+        <i class="faq-icon">+</i>
+      </button>
+      <div class="faq-body">
+        <p class="faq-ans">بالتأكيد! عندنا طلاب من السعودية والإمارات ودول عربية كتير. الحصص أونلاين بالكامل والأسعار بالريال السعودي متاحة.</p>
+      </div>
+    </div>
+
+    <!-- Q8 -->
+    <div class="faq-item rv">
+      <button class="faq-btn" onclick="faqToggle(this)">
+        <span class="faq-q">👥 فردي ولا جروبات — الفرق إيه؟</span>
+        <i class="faq-icon">+</i>
+      </button>
+      <div class="faq-body">
+        <p class="faq-ans">الدروس الفردية بتضمن اهتمام كامل بطفلك وخطة دراسية مخصصة. الجروبات (٢-٤ طلاب) أرخص وبتضيف روح المنافسة الإيجابية. الاتنين متاحين — اختار على حسب احتياج طفلك.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CTA bottom -->
+  <div class="faq-cta rv">
+    <p>
+      <strong>لسه عندك سؤال؟ 🤔</strong>
+      تواصل معنا على واتساب وهنرد عليك في أقل من ساعة
+    </p>
+    <a href="https://wa.me/201066414702?text=عندي سؤال عن GG Genius Generations" class="bm-primary" style="display:inline-flex">
+      <span class="wa-dot"></span>
+      <span>اسألنا على واتساب</span>
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+
+  <!-- FIX 8: Footer CTA — آخر فرصة للتحويل قبل مغادرة الصفحة -->
+  <div class="ft-cta-strip">
+    <div class="ft-cta-text">
+      <span class="ft-cta-title">جاهز للبدء؟</span>
+      <span class="ft-cta-sub">احجز حصتك التجريبية المجانية اليوم — بدون أي التزام</span>
+    </div>
+    <a href="https://wa.me/201066414702?text=أريد حجز حصة تجريبية مجانية" class="ft-cta-btn" target="_blank" rel="noopener" aria-label="احجز حصتك التجريبية المجانية عبر واتساب">
+      <span class="wa-dot"></span>
+      <span>احجز مجاناً</span>
+    </a>
+  </div>
+
+  <div class="ftgrid">
+
+    <!-- عمود البراند -->
+    <div class="ftbrand">
+      <div class="ftlogo">
+        <picture>
+          <source srcset="images/logo/logo-ft.webp" type="image/webp">
+          <img src="images/logo/logo-ft.png" alt="شعار GG Genius Generations" width="60" height="60">
+        </picture>
+      </div>
+      <p>Genius Generations – منصتك التعليمية للفهم الحقيقي. نؤمن بأن التعليم الجيد يغير الحياة</p>
+
+      <!-- FIX 3: aria-label + روابط حقيقية لأيقونات السوشيال -->
+
+    </div>
+
+    <!-- روابط سريعة -->
+    <div class="ftcol">
+      <h5>روابط سريعة</h5>
+      <ul class="ftlinks">
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#courses">الخدمات</a></li>
+        <li><a href="#faq">الأسئلة الشائعة</a></li>
+        <li><a href="#team">الفريق</a></li>
+      </ul>
+    </div>
+
+    <!-- تواصل معنا -->
+    <div class="ftcol">
+      <h5>تواصل معنا</h5>
+      <!-- FIX 6: address element لقارئات الشاشة -->
+      <address class="ftcon">
+        <!-- FIX 2: رقم قابل للنقر -->
+        <div>
+          <span aria-hidden="true">📞</span>
+          <a href="tel:+201022746858" aria-label="اتصل بنا: 01022746858">‎+20 102 274 6858</a>
+        </div>
+        <!-- FIX 7: بريد حقيقي بدل Cloudflare -->
+        <div>
+          <span aria-hidden="true">✉️</span>
+          <a href="mailto:ggacademy.support@gmail.com" aria-label="راسلنا على البريد الإلكتروني">ggacademy.support@gmail.com</a>
+        </div>
+
+
+      </address>
+    </div>
+
+  </div>
+
+  <!-- FIX 1+5: تباين صحيح + سنة تلقائية -->
+  <div class="ftbot">
+    <span>© <span id="ftYear">2025</span> GG – Genius Generations. جميع الحقوق محفوظة</span>
+    <span>صُنع بـ ❤️ لأجل طلاب مصر</span>
+  </div>
+
+</footer>
+
+<!-- WA -->
+<a href="https://wa.me/201066414702?text=مرحبا! أريد الاستفسار عن خدمات GG" class="wabtn" target="_blank" rel="noopener" aria-label="تواصل معنا على واتساب">
+  <div class="watip">تواصل معنا الآن</div>
+  <svg viewBox="0 0 24 24" width="28" height="28" fill="#fff" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
